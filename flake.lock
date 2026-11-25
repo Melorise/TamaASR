@@ -2,11 +2,11 @@
   "nodes": {
     "nixpkgs": {
       "locked": {
-        "lastModified": 1794951958,
-        "narHash": "sha256-8F/HCskdlo5OhmRovzjUdoxEFF3SNBBU/2HxqXBAwlc=",
+        "lastModified": 1795561257,
+        "narHash": "sha256-TWgmFzqH6fZHNzfZzDY+SMHLACwjdpAgTlmtI2/bCDU=",
         "owner": "Melorise",
         "repo": "nixpkgs",
-        "rev": "c439c1cd628408f02da361f1d1e52ad662a5ad2f",
+        "rev": "0a5922fa762e2e24777c44a91d95ed46416f7d6b",
         "type": "github"
       },
       "original": {
